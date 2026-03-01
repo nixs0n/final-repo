@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/1b93ad0569.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+  <div class="container">
+    <nav>
+      <img src="images/logo.png" class="logo">
+      <ul>
+        <li><a href="#header"> Home</a></li>
+        <li><a href="#about"> About</a></li>
+        <li><a href="#services"> Certifications</a></li>
+        <button class="btnLogin-popup">Login</button>
+        </ul>
+      
+    </nav>
+
+      <div class="wrapper">
+        <span class="icon-close"><i class="fa-solid fa-xmark"></i></span>
+        <div class="form-box login">
+          <h2>Login</h2>
+          <form action="#">
+            <div class="input-box">
+              <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                <input type="email" required>
+                <label>Email</label>  
+            </div>
+             <div class="input-box">
+              <span class="icon"><i class="fa-solid fa-lock"></i></span>
+                <input type="password" required>
+                <label>Password</label>  
+            </div>
+            <div class="remember-forgot">
+            <label><input type="checkbox"> Remember me</label>
+            <a href="#">Forgot Password?</a>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <div class="login-register">
+              <p>Don't have an account?<a href="#" class="register-link"> Register</a></p>
+            </div>
+          </form>
+        </div>
+        <div class="form-box register">
+          <h2>Registration</h2>
+          <form action="#">
+            <div class="input-box">
+              <span class="icon"><i class="fa-solid fa-user"></i></span>
+                <input type="text" required>
+                <label>Username</label>  
+            </div>
+            <div class="input-box">
+              <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+                <input type="email" required>
+                <label>Email</label>  
+            </div>
+             <div class="input-box">
+              <span class="icon"><i class="fa-solid fa-lock"></i></span>
+                <input type="password" required>
+                <label>Password</label>  
+            </div>
+            <div class="remember-forgot">
+            <label><input type="checkbox"> I agree to the terms & conditions</label>
+            </div>
+            <button type="submit" class="btn">Register</button>
+            <div class="login-register">
+              <p>Already have an account?<a href="#" class="login-link"> Login</a></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    <div class="header-text">
+      <p>Hi! I'm <span>Romnick</span> Doromal</p>
+      <h1>WELCOME TO MY <span>PORTFOLIO</span></h1>
+    </div>
+  </div>
+</div>
+<!-----------about---------->
+<div id="about">
+  <div class="container">
+    <div class="row">
+      <div class="about-col-1">
+        <img src="images/2.jpg">
+      </div>
+      <div class="about-col-2">
+        <h1 class="subtitle">About Me</h1>
+        <p>I am a dedicated working student currently balancing
+          two professional roles while continuously building my
+          skills and experience. At 28 years old, I have accumulated
+          over 10 years of work experience, demonstrating strong commitment,
+          adaptability, and consistent growth throughout my career. In my
+          primary role, I was recommended for promotion to Payments and
+          Fraud Specialist even before becoming a regular employee,
+          reflecting my strong performance, analytical ability, and reliability,
+          and I have been in this position for over a year. At the same time,
+          I work as a Virtual Assistant managing social media platforms such as Threads,
+          Instagram, and Twitter, where I handle content management and online engagement.
+          I also hold various certifications related to my past work experience and personal
+          development, highlighting my commitment to continuous learning and professional growth.</p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+            <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+            <p class="tab-links" onclick="opentab('Education')">Education</p>
+          </div>
+          <div class="tab-contents active-tab" id="Skills">
+            <ul>
+              <li><span>Fraud Analysis & Transaction Monitoring</span><br>Detecting suspicious activities, mitigating financial risk, and supporting AML compliance.</li>
+              <li><span>Payments Operations & Problem Resolution</span><br>Managing deposits, withdrawals, reconciliations, and resolving complex payment issues efficiently.</li>
+              <li><span>Technical & Customer Support Expertise</span><br>Delivering high-quality support, troubleshooting platform issues, and ensuring strong client experience.</li>
+            </ul>
+          </div><div class="tab-contents" id="Experience">
+            <ul>
+              <li><span>January 2025-Present</span><br>Payments and Fraud Specialist</li>
+              <li><span>October 2023 - August 2024</span><br>Shopify Support Advisor</li>
+              <li><span>December 2022 - September 2023</span><br>Comcast Tier 2 Techical Support</li>
+            </ul>
+          </div><div class="tab-contents"  id="Education">
+            <ul>
+              <li><span>2020-Present</span><br>Informatics Manila - BSIT </li>
+              <li><span>2014-2016</span><br>AMA Computer Learning Center - Web App Development</li>
+            </ul>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--------services------->
+<div id="services">
+  <div class="container">
+    <h1 class="sub-title">Certifications</h1>
+    <div class="services-list">
+      <div>
+        <i class="fa-solid fa-certificate"></i>
+        <h2>AML/CTF Fundamentals</h2>
+        <p>The AML/CTF Fundamentals Certification provides essential knowledge on anti-money laundering (AML) and counter-terrorist financing (CTF) laws, focusing on key concepts, regulations (e.g., AMLA), and compliance measures like Know-Your-Customer (KYC).</p>
+        <a href="https://amlctftrainings.thinkific.com/certificates/nrzv6hru7f">View</a>
+      </div>
+      <div>
+        <i class="fa-solid fa-certificate"></i>
+        <h2>Certified Six Sigma Yellow Belt</h2>
+        <p>Analyses data using graphical techniques in Minitab Statistical Software. Determines the root causes of a problem using several root-cause analysis techniques.</p>
+        <a href="https://digitalcredentials.aigproexcellence.com/en/verify/33720739178219?ref=email">View</a>
+      </div>
+      <div>
+        <i class="fa-solid fa-certificate"></i>
+        <h2>Certified Six Sigma White Belt</h2>
+        <p>The AIGPE Certified Six Sigma White Belt is a professional who has an initial understanding of Six Sigma, Lean, and Kaizen.</p>
+        <a href="https://digitalcredentials.aigproexcellence.com/en/verify/66450423902578?ref=email">View</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="copyright">
+  <p><i class="fa-regular fa-copyright"></i> 2026 Rom. All Rights Reserved.</p>
+</div>
+
+<script>
+var tablinks = document.getElementsByClassName("tab-links");
+  var tabcontents = document.getElementsByClassName("tab-contents");
+  function opentab(tabname){
+    for(tablink of tablinks){
+      tablink.classList.remove("active-link");
+    }
+    for(tabcontent of tabcontents){
+      tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+  }
+</script>
+
+<script>
+  const wrapper = document.querySelector('.wrapper');
+  const loginlink = document.querySelector('.login-link');
+  const registerlink = document.querySelector('.register-link'); 
+  const btnPopup = document.querySelector('.btnLogin-popup'); 
+  const iconClose = document.querySelector('.icon-close'); 
+
+  registerlink.addEventListener('click', ()=> {
+    wrapper.classList.add('active');
+  });
+
+  loginlink.addEventListener('click', ()=> {
+    wrapper.classList.remove('active');
+  });
+
+  btnPopup.addEventListener('click', ()=> {
+    wrapper.classList.add('active-popup');
+  });
+
+   iconClose.addEventListener('click', ()=> {
+    wrapper.classList.remove('active-popup');
+  });
+</script>
+
+</body>
+</html>
